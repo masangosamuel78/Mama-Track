@@ -1,6 +1,6 @@
 {
-  "name": "MamaTrack",
-  "description": "Secure, high-precision maternal health platform for tracking pregnancy progress, vitals, and clinical visits with AI-driven risk insights.",
+  "name": "Mama-Track",
+  "description": "Prototype web application for maternal and child health follow-up workflows, with patient management, reminders and an experimental AI-assisted assessment flow. Not clinically validated.",
   "requestFramePermissions": [
     "camera",
     "geolocation",
